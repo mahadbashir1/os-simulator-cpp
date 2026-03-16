@@ -1,0 +1,32 @@
+# Ignore all specific compiled binaries from Linux/WSL without extensions
+CreateDirectory
+CreateFile
+DeleteDirectory
+DisplayFile
+Time
+calculator
+calendar
+delete
+fcfs
+moveFile
+notepad
+os
+stopwatch
+tictactoe
+source
+
+# Ignore common executable extensions
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Ignore macOS clutter
+.DS_Store
+
+# Ignore VS code workspace config
+.vscode/
